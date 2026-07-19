@@ -1,0 +1,3 @@
+patient_id,first_name,last_name,dob,ssn,gender,address,phone,insurance_id,hospital_id,last_updated
+P001,Amit,Sharma,1985-04-12,999-12-3456,M,123 Main St Mumbai,9876543210,INS-7788,HOSP-901,2026-07-19 10:00:00
+P002,Priya,Patel,1992-11-23,888-98-7654,F,456 Park Ave Delhi,9123456789,INS-4455,HOSP-902,2026-07-19 10:05:00

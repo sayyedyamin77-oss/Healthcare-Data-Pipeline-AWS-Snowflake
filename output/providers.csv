@@ -1,0 +1,51 @@
+provider_id,provider_name,specialty,hospital_id
+PROV0001,Dr. Watson,Emergency Medicine,HOSP_A
+PROV0002,Dr. Armstrong,Emergency Medicine,HOSP_B
+PROV0003,Dr. Valenzuela,Orthopedics,HOSP_B
+PROV0004,Dr. Williams,Cardiology,HOSP_C
+PROV0005,Dr. Douglas,Pulmonology,HOSP_A
+PROV0006,Dr. Garner,Emergency Medicine,HOSP_B
+PROV0007,Dr. Bailey,Pulmonology,HOSP_B
+PROV0008,Dr. Martin,Cardiology,HOSP_A
+PROV0009,Dr. Mendoza,Emergency Medicine,HOSP_C
+PROV0010,Dr. Baker,Orthopedics,HOSP_B
+PROV0011,Dr. Hester,Orthopedics,HOSP_B
+PROV0012,Dr. Little,Endocrinology,HOSP_C
+PROV0013,Dr. Mora,Endocrinology,HOSP_A
+PROV0014,Dr. Nelson,General Medicine,HOSP_C
+PROV0015,Dr. Moore,Pulmonology,HOSP_A
+PROV0016,Dr. Hunt,Pulmonology,HOSP_B
+PROV0017,Dr. Green,Pulmonology,HOSP_B
+PROV0018,Dr. Coleman,Endocrinology,HOSP_A
+PROV0019,Dr. Nash,Orthopedics,HOSP_C
+PROV0020,Dr. Barnes,Emergency Medicine,HOSP_B
+PROV0021,Dr. Duffy,General Medicine,HOSP_B
+PROV0022,Dr. Owens,Pulmonology,HOSP_A
+PROV0023,Dr. Molina,Endocrinology,HOSP_C
+PROV0024,Dr. Davis,Cardiology,HOSP_A
+PROV0025,Dr. Robles,Endocrinology,HOSP_A
+PROV0026,Dr. Mitchell,General Medicine,HOSP_A
+PROV0027,Dr. Stevenson,Pulmonology,HOSP_B
+PROV0028,Dr. Washington,General Medicine,HOSP_A
+PROV0029,Dr. Hale,Emergency Medicine,HOSP_B
+PROV0030,Dr. Morgan,Pulmonology,HOSP_B
+PROV0031,Dr. Cohen,Orthopedics,HOSP_A
+PROV0032,Dr. Garcia,Endocrinology,HOSP_C
+PROV0033,Dr. Hunt,Orthopedics,HOSP_B
+PROV0034,Dr. Taylor,Orthopedics,HOSP_C
+PROV0035,Dr. Hartman,Cardiology,HOSP_C
+PROV0036,Dr. Johnson,Emergency Medicine,HOSP_C
+PROV0037,Dr. Miles,Emergency Medicine,HOSP_B
+PROV0038,Dr. Fuentes,Pulmonology,HOSP_C
+PROV0039,Dr. Floyd,Pulmonology,HOSP_B
+PROV0040,Dr. Gilbert,General Medicine,HOSP_B
+PROV0041,Dr. Foster,Endocrinology,HOSP_B
+PROV0042,Dr. Bond,Orthopedics,HOSP_B
+PROV0043,Dr. Erickson,General Medicine,HOSP_A
+PROV0044,Dr. Bush,Endocrinology,HOSP_B
+PROV0045,Dr. Brown,Cardiology,HOSP_C
+PROV0046,Dr. Stevens,Orthopedics,HOSP_B
+PROV0047,Dr. Strickland,Emergency Medicine,HOSP_A
+PROV0048,Dr. Brown,Emergency Medicine,HOSP_A
+PROV0049,Dr. Brooks,Endocrinology,HOSP_C
+PROV0050,Dr. Hayes,Emergency Medicine,HOSP_B
